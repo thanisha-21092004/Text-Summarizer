@@ -1,5 +1,5 @@
 
-# Text Summarizer
+# Text Summarization System
 
 A Python-based text summarization tool that automatically generates concise summaries from long articles, documents, or text inputs using NLP techniques.
 
